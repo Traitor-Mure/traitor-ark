@@ -1,0 +1,30 @@
+site_name: The Memory Ark
+site_url: https://memory-ark.com
+repo_url: https://github.com/Thestebbman/Memory_Ark
+repo_name: Thestebbman/Memory_Ark
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.action.edit
+nav:
+  - Start Here: index.md
+  - Ricky:
+      - Life Map: ricky/index.md
+      - "Birth to Kindergarten": ricky/01-birth-kindergarten.md
+      - "OLSH Catholic School, 1st–7th": ricky/02-olsh.md
+      - "High School 1992–1996": ricky/03-high-school.md
+      - "Daughter Born / Coast Guard — 1997": ricky/04-1997.md
+      - "Relationship 1999–2004": ricky/05-relationship-1999-2004.md
+      - "ADITUS — 2005": ricky/06-aditus-2005.md
+      - "Sullivan and Associates — 2006": ricky/07-sullivan-2006.md
+      - "Relationship 2010–2016": ricky/08-relationship-2010-2016.md
+      - "Relationship 2016–2021": ricky/09-relationship-2016-2021.md
+      - "Lawyers 2021–2025, Attacked 2025, Case Dismissed 2026": ricky/10-lawyers-2021-2026.md
+      - "Working With AI Since 2024": ricky/11-ai-since-2024.md
+  - Investigations: investigations/index.md
+  - People: people/index.md
+  - How To Make Your Own: make-your-own.md
